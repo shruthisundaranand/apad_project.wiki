@@ -22,4 +22,4 @@ Jira will be used to assign and keep track of deliverables.
 
 ## High Level Sketch of Application
 
-## Choice of tools and approach
+## Choice of Tools and Approach
