@@ -1,6 +1,6 @@
 # Phase 1
 
-## R1-1 Project Plan
+## Project Plan
 
 ### Team Members
 Shruthi Sundaranand, Harini Ala, Joshua George, Abhinav Sharma, and Shreyas KV
@@ -18,8 +18,8 @@ Jira will be used to assign and keep track of deliverables.
 
 ### Implementation Methodology Used
 
-## R1-2 All Features on a Board
+## All Features on a Board
 
-## R1-3 High Level Sketch of Application
+## High Level Sketch of Application
 
-## R1-4 Choice of tools and approach
+## Choice of tools and approach
