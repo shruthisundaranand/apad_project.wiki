@@ -21,5 +21,7 @@ Jira will be used to assign and keep track of deliverables.
 ## All Features on a Board
 
 ## High Level Sketch of Application
+To give a rundown for how the application will look and work, we have created a Google Document with visuals and explanation for each page: https://docs.google.com/document/d/1e5IrZORAaoGGBU8X8Jzu119fD5BiseqO6-94yF8wZyQ/edit?usp=sharing
+
 
 ## Choice of Tools and Approach
