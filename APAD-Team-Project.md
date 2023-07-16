@@ -6,7 +6,7 @@
 Shruthi Sundaranand, Harini Ala, Joshua George, Abhinav Sharma, and Shreyas KV
 
 ### Sprint Velocity
-Our sprint velocity 14 per sprint cycle where each sprint cycle is 7 days.We are going have daily stand up meets to discuss the progress and blocks in the development process.
+Our sprint velocity is 14 per sprint cycle where each sprint cycle is 7 days. We are going have daily stand up meets to discuss the progress and blocks in the development process.
 
 ### Collaboration Tools Used
 To communicate with each other, we will use Slack and Whatsapp. Slack is primarily to send documents, links, and other resources to make it easier to access them from our computer. Whatsapp is for quick communication with each other to plan meetings and get updates from each other.
@@ -24,7 +24,7 @@ We are using Agile scrum methodology and follow the scrum principles in the proj
 
 ##### Product owner - Joshua
 ##### Scrum master - Abhinav
-##### Scrum development team -Everyone
+##### Scrum development team - Everyone
 
 #### Software Development Life cycle
 1. Requirement analysis - We will decide on the system requirements and map them to user stories
@@ -46,7 +46,7 @@ We are using Agile scrum methodology and follow the scrum principles in the proj
 ##### Technical process
       1. Software requirements definition process - Research about existing tools, framework and softwares available for front-end, back-end, database 
          and cloud, deciding on the most feasible softwares.
-      2. Design process - design patterns on python,components, no of pages and navigation between pages on the front-end.Secure encryption for user-id 
+      2. Design process - design patterns on Python, components, no of pages and navigation between pages on the front-end. Secure encryption for user-id 
          and password
       3. Verification process - testing
 
