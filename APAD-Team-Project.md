@@ -22,9 +22,9 @@ We are using Agile scrum methodology and follow the scrum principles in the proj
 #### Scrum values for project success - Transparency, Reflection, Adaptation
 #### Scrum values for project teams - Commitment, Courage, Focus, Openness, Respect
 
-> Product owner - Joshua
-> Scrum master - Abhinav
-> Scrum development team -Everyone
+##### Product owner - Joshua
+##### Scrum master - Abhinav
+##### Scrum development team -Everyone
 
 #### Software Development Life cycle
 1. Requirement analysis - We will decide on the system requirements and map them to user stories
@@ -35,15 +35,15 @@ We are using Agile scrum methodology and follow the scrum principles in the proj
 
 #### Software Life cycle processes
 
-> **Agreement process**
+##### **Agreement process**
   **Knowledge management** - wiki page
   **Quality Management** - code review on Github
 
-> **Technical Management process**
+##### **Technical Management process**
   **Project planning process** - brainstorming, meetings over zoom, slack to decide the tools, work items and deployment process for the project
   **Quality assurance** - testing and code review
 
-> **Technical process**
+##### **Technical process**
   **Software requirements definition process** - Research about existing tools, framework and softwares available for front-end, back-end, database and 
    cloud, deciding on the most feasible softwares.
   **Design process** - design patterns on python, 
