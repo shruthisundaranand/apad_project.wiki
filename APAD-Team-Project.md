@@ -36,20 +36,20 @@ We are using Agile scrum methodology and follow the scrum principles in the proj
 #### Software Life cycle processes
 
 > **Agreement process**
-  -**Knowledge management** - wiki page
-  -**Quality Management** - code review on Github
+  **Knowledge management** - wiki page
+  **Quality Management** - code review on Github
 
 > **Technical Management process**
-  -**Project planning process** - brainstorming, meetings over zoom, slack to decide the tools, work items and deployment process for the project
-  -**Quality assurance** - testing and code review
+  **Project planning process** - brainstorming, meetings over zoom, slack to decide the tools, work items and deployment process for the project
+  **Quality assurance** - testing and code review
 
 > **Technical process**
-  -**Software requirements definition process** - Research about existing tools, framework and softwares available for front-end, back-end, database and 
+  **Software requirements definition process** - Research about existing tools, framework and softwares available for front-end, back-end, database and 
    cloud, deciding on the most feasible softwares.
-  -**Design process** - design patterns on python, 
+  **Design process** - design patterns on python, 
    components, no of pages and navigation between pages on the front-end
    Secure encryption for user-id and password
-  -**Verification process** - testing
+  **Verification process** - testing
 
 ## All Features on a Board
 
