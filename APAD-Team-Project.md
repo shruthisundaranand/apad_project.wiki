@@ -35,9 +35,9 @@ We are using Agile scrum methodology and follow the scrum principles in the proj
 
 #### Software Life cycle processes
 
-##### **Agreement process**
-  **Knowledge management** - wiki page
-  **Quality Management** - code review on Github
+1. **Agreement process**
+  > **Knowledge management** - wiki page
+  > **Quality Management** - code review on Github
 
 ##### **Technical Management process**
   **Project planning process** - brainstorming, meetings over zoom, slack to decide the tools, work items and deployment process for the project
