@@ -6,6 +6,7 @@
 Shruthi Sundaranand, Harini Ala, Joshua George, Abhinav Sharma, and Shreyas KV
 
 ### Sprint Velocity
+Our sprint velocity 14 per sprint cycle where each sprint cycle is 7 days.We are going have daily stand up meets to discuss the progress and blocks in the development process.
 
 ### Collaboration Tools Used
 To communicate with each other, we will use Slack and Whatsapp. Slack is primarily to send documents, links, and other resources to make it easier to access them from our computer. Whatsapp is for quick communication with each other to plan meetings and get updates from each other.
@@ -17,6 +18,38 @@ Github will be used to hold all of our code as the project progresses.
 Jira will be used to assign and keep track of deliverables.
 
 ### Implementation Methodology Used
+We are using Agile scrum methodology and follow the scrum principles in the project development.
+#### Scrum values for project success - Transparency, Reflection, Adaptation
+#### Scrum values for project teams - Commitment, Courage, Focus, Openness, Respect
+
+> Product owner - Joshua
+> Scrum master - Abhinav
+> Scrum development team -Everyone
+
+#### Software Development Life cycle
+1. Requirement analysis - We will decide on the system requirements and map them to user stories
+2. Design - We will the architecture of front-end and back-end
+3. Implementation - We will develop the frontend web pages using React, create a mangoDB and connect it using python flask to the frontend
+4. Analysis - We will analyze the application using code reviews and testing
+5. Evolution - We will further analyze how the application can scale and how the new features can be accommodated in our application
+
+#### Software Life cycle processes
+
+> **Agreement process**
+  -**Knowledge management** - wiki page
+  -**Quality Management** - code review on Github
+
+> **Technical Management process**
+  -**Project planning process** - brainstorming, meetings over zoom, slack to decide the tools, work items and deployment process for the project
+  -**Quality assurance** - testing and code review
+
+> **Technical process**
+  -**Software requirements definition process** - Research about existing tools, framework and softwares available for front-end, back-end, database and 
+   cloud, deciding on the most feasible softwares.
+  -**Design process** - design patterns on python, 
+   components, no of pages and navigation between pages on the front-end
+   Secure encryption for user-id and password
+  -**Verification process** - testing
 
 ## All Features on a Board
 
