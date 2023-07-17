@@ -57,13 +57,18 @@ To give a rundown for how the application will look and work, we have created a 
 
 
 ## Choice of Tools and Approach
-### Backend Tools
-NoSQL Database: MongoDB
+### Backend
 IDE: Visual Studio
 Programming Language: Python
 Framework: Flask
 Libraries: PyFlask, PyMongo, DefaultDict
-Deployment: Heroku 
+ 
+
+###Database
+NoSQL Database: MongoDB
+
+###Cloud
+Deployment: Heroku
 
 ### Frontend Tools
 Programming Language: JavaScript
