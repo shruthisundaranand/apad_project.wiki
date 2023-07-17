@@ -93,3 +93,6 @@ Repository: GitHub
 Communication: Slack and Whatsapp
 
 Virtual Communication: Zoom
+
+### Flow Chart
+We have created a flow chart that shows how our web app should work: https://docs.google.com/document/d/1Hdff17EzWGscOQ2Q1yS1D-6X1X_g8CV66O7Sz82qDIM/edit?usp=sharing. This details where each page will take the user as they navigate through the app.
