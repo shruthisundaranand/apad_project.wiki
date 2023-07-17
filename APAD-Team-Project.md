@@ -83,7 +83,11 @@ Deployment: Heroku
 
 
 ### Other Tools
+
 Work Item Tracking: Jira
+
 Repository: GitHub
+
 Communication: Slack and Whatsapp
+
 Virtual Communication: Zoom
