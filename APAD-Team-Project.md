@@ -53,7 +53,7 @@ We are using Agile scrum methodology and follow the scrum principles in the proj
 ## All Features on a Board
 https://advancedroadmapsoss.atlassian.net/jira/software/projects/AL/boards/5/backlog
 
-We have added the professor, Abhay Samant, to our Jira board to have access to our work items in real time.
+We have added the professor, Abhay Samant, to our Jira board to have access to our work items in real time. Each work item has Acceptance Criteria attached to it.
 
 ## High Level Sketch of Application
 To give a rundown for how the application will look and work, we have created a Google Document with visuals and explanation for each page: https://docs.google.com/document/d/1e5IrZORAaoGGBU8X8Jzu119fD5BiseqO6-94yF8wZyQ/edit?usp=sharing
