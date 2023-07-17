@@ -63,20 +63,20 @@ IDE: Visual Studio
 Programming Language: Python
 Framework: Flask
 Libraries: PyFlask, PyMongo, DefaultDict
- 
-
-###Database
-NoSQL Database: MongoDB
-
-###Cloud
-Deployment: Heroku
 
 ### Frontend Tools
 Programming Language: JavaScript
 IDE: Visual Studio
 Framework: ReactJS
 
-### Collaboration Tools
+### Database
+NoSQL Database: MongoDB
+
+### Cloud
+Deployment: Heroku
+
+
+### Other Tools
 Work Item Tracking: Jira
 Repository: GitHub
 Communication: Slack and Whatsapp
