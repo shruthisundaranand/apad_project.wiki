@@ -60,13 +60,19 @@ To give a rundown for how the application will look and work, we have created a 
 ## Choice of Tools and Approach
 ### Backend
 IDE: Visual Studio
+
 Programming Language: Python
+
 Framework: Flask
+
 Libraries: PyFlask, PyMongo, DefaultDict
 
 ### Frontend Tools
+
 Programming Language: JavaScript
+
 IDE: Visual Studio
+
 Framework: ReactJS
 
 ### Database
