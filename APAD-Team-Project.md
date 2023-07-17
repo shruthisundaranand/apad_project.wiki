@@ -22,9 +22,9 @@ We are using Agile scrum methodology and follow the scrum principles in the proj
 #### Scrum values for project success - Transparency, Reflection, Adaptation
 #### Scrum values for project teams - Commitment, Courage, Focus, Openness, Respect
 
-##### Product owner - Joshua
-##### Scrum master - Abhinav
-##### Scrum development team - Everyone
+##### Product owner - Joshua George
+##### Scrum master - Abhinav Sharma
+##### Scrum development team - Shruthi Sundaranand, Harini Ala, Joshua George, Abhinav Sharma, and Shreyas KV
 
 #### Software Development Life cycle
 1. Requirement analysis - We will decide on the system requirements and map them to user stories
