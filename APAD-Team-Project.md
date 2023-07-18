@@ -36,19 +36,23 @@ We are using Agile scrum methodology and follow the scrum principles in the proj
 #### Software Life cycle processes
 
 ##### Agreement process
-      1. Knowledge management - wiki page
-      2. Quality Management - code review on Github
+
+1. Knowledge management - wiki page
+2. Quality Management - code review on Github
 
 ##### Technical Management process
-      1. Project planning process - brainstorming, meetings over zoom, slack to decide the tools, work items and deployment process for the project
-      2. Quality assurance - testing and code review
+      
+1. Project planning process - brainstorming, meetings over zoom, slack to decide the tools, work items and deployment process for the project
+      
+2. Quality assurance - testing and code review
 
 ##### Technical process
-      1. Software requirements definition process - Research about existing tools, framework and softwares available for front-end, back-end, database 
-         and cloud, deciding on the most feasible softwares.
-      2. Design process - design patterns on Python, components, no of pages and navigation between pages on the front-end. Secure encryption for user-id 
-         and password
-      3. Verification process - testing
+      
+1. Software requirements definition process - Research about existing tools, framework and softwares available for front-end, back-end, database and cloud, deciding on the most feasible softwares.
+      
+2. Design process - design patterns on Python, components, no of pages and navigation between pages on the front-end. Secure encryption for user-id and password
+     
+3. Verification process - testing
 
 ## All Features on a Board
 https://advancedroadmapsoss.atlassian.net/jira/software/projects/AL/boards/5/backlog
