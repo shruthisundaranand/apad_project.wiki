@@ -1,1 +1,1 @@
-Welcome to the apad_project wiki! This wiki goes into how the project has progressed over the course of the assignment.
+Welcome to the apad_project wiki! This wiki goes into how the project has progressed over the course of the assignment. There is a page for Phase 1 that describes how the project will be carried out. Phase two discusses the code itself.
